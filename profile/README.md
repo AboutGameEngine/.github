@@ -17,7 +17,13 @@
 
 ## 相关项目
 
-[AboutGame/cpp-game-engine-book](https://github.com/AboutGame/cpp-game-engine-book) · [AboutGame/Hatzap](https://github.com/AboutGame/Hatzap) · [AboutGame/Rootex](https://github.com/AboutGame/Rootex) · [Game-Challenge/3DEngine](https://github.com/Game-Challenge/3DEngine) · [Game-Challenge/SanityEngine](https://github.com/Game-Challenge/SanityEngine)
+[AboutGame/cpp-game-engine-book](https://github.com/AboutGame/cpp-game-engine-book) · [AboutGame/Hatzap](https://github.com/AboutGame/Hatzap) · [AboutGame/Rootex](https://github.com/AboutGame/Rootex) · [Game-Challenge/3DEngine](https://github.com/Game-Challenge/3DEngine)
+
+## 引擎实现与开发库
+
+- [commons-gdx](https://github.com/AboutGameEngine/commons-gdx) · libGDX 工具组件
+- [pygame](https://github.com/AboutGameEngine/pygame) · Python 游戏开发
+- [SanityEngine](https://github.com/AboutGameEngine/SanityEngine) · D3D12 游戏引擎
 
 ## 相关专题
 
