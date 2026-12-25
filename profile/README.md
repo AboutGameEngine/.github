@@ -4,7 +4,7 @@
 
 ## 项目入口
 
-- [MonoGame](https://github.com/AboutGameEngine/MonoGame)
+- [MonoGame](https://github.com/AboutGameEngine/MonoGame) · [Amazon Fire 手柄适配](https://github.com/AboutGameEngine/MonoGame/tree/variants/amazon-fire)
 - [MonoGame-Samples](https://github.com/AboutGameEngine/MonoGame-Samples) · MonoGame
 - [MonogameDistanceFont](https://github.com/AboutGameEngine/MonogameDistanceFont) · MonoGame
 - [MonoGameUtilityClasses](https://github.com/AboutGameEngine/MonoGameUtilityClasses) · MonoGame
